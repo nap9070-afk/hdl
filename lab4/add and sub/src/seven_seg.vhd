@@ -41,7 +41,7 @@ begin
 				when "1101" => seven_seg_out <= "0100001";
 				when "1110" => seven_seg_out <= "0000110";
 				when "1111" => seven_seg_out <= "0001110";
-				when others => seven_seg_out <= "0110110";
+				when others => seven_seg_out <= "1000000";
 			end case;
 	end if;
   end process; 
